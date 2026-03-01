@@ -5,11 +5,4 @@ Currently, only the **Login** and **Register** forms are designed; products and 
 
 ---
 
-## 🔍 Live Demo
-
-[Visit live site](https://rodramar7.github.io/HTML-CSS-JS/)  
-
----
-
-## 📂 Project Structure
 
